@@ -13,15 +13,15 @@
   <body>
     <header class="site-header">
       <nav class="nav container" aria-label="Primary navigation">
-        <a class="brand" href="#home" aria-label="Go to home">PL<span>.</span></a>
+        <a class="brand" href="#home" aria-label="Go to home">Expose</a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
           <span class="sr-only">Toggle navigation</span>
           <span></span><span></span><span></span>
         </button>
         <div class="nav-links" id="nav-links">
-          <a href="#about">About</a>
-          <a href="#projects">Projects</a>
+          <a href="#home">Home</a>
           <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
           <a href="#education">Education</a>
           <a href="#certifications">Certificates</a>
           <a href="#contact">Contact</a>
@@ -35,13 +35,19 @@
     <main>
       <section class="hero container" id="home">
         <div class="hero-copy">
-          <p class="eyebrow">Full Stack Developer (MERN)</p>
-          <h1>Pangi Lalibabu</h1>
-          <p class="hero-text">Building responsive web applications with a data-informed approach.</p>
+          <p class="eyebrow">Welcome to my portfolio</p>
+          <h1>Hi, I’m <span>Pangi Lalibabu</span></h1>
+          <p class="role">Full Stack Developer (MERN)</p>
+          <p class="hero-text">I build data-informed, responsive web applications and create practical digital experiences.</p>
           <div class="hero-actions">
-            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button primary" href="#projects">View Projects <span aria-hidden="true">↗</span></a>
             <a class="button secondary" href="#contact">Contact Me</a>
+            <a class="button secondary" href="mailto:pangilalibabu8@gmail.com">Download Resume</a>
           </div>
+          <ul class="hero-meta" aria-label="Quick information">
+            <li><span>●</span> Open to work</li>
+            <li>Based in India</li>
+          </ul>
         </div>
         <figure class="profile-frame">
           <img
@@ -50,6 +56,7 @@
             width="720"
             height="900"
           />
+          <figcaption>Builds simple, useful things</figcaption>
         </figure>
       </section>
 
